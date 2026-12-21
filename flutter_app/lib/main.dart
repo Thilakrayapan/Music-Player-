@@ -5,13 +5,6 @@ import 'screens/home_screen.dart';
 Future<void> main() async {
   WidgetsFlutterBinding.ensureInitialized();
 
-  // When you connect Firebase (after running `flutterfire configure`):
-  // 1. Add: import 'package:firebase_core/firebase_core.dart';
-  // 2. Add: import 'firebase_options.dart';
-  // 3. Uncomment the line below:
-  // await Firebase.initializeApp(options: DefaultFirebaseOptions.currentPlatform);
-  // 4. Set `enabled = true` inside lib/services/firebase_service.dart
-
   runApp(const CadenceApp());
 }
 

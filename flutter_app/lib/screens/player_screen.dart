@@ -67,7 +67,7 @@ class PlayerScreen extends StatelessWidget {
         padding: const EdgeInsets.all(24),
         child: Column(
           children: [
-            // Simple minimal cover placeholder
+          
             Expanded(
               child: Center(
                 child: AspectRatio(
@@ -89,7 +89,7 @@ class PlayerScreen extends StatelessWidget {
             ),
             const SizedBox(height: 24),
 
-            // Song title & metadata
+            
             Text(
               song.title,
               textAlign: TextAlign.center,
@@ -107,7 +107,7 @@ class PlayerScreen extends StatelessWidget {
             ),
             const SizedBox(height: 20),
 
-            // Seek slider
+
             StreamBuilder<Duration>(
               stream: player.positionStream,
               builder: (context, snapshot) {
@@ -147,7 +147,6 @@ class PlayerScreen extends StatelessWidget {
             ),
             const SizedBox(height: 16),
 
-            // Playback controls: Shuffle, Previous, Play/Pause, Next, Repeat
             Row(
               mainAxisAlignment: MainAxisAlignment.spaceEvenly,
               children: [

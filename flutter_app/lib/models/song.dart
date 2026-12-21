@@ -5,8 +5,7 @@ class Song {
   final String album;
   final String genre;
   final int durationSeconds;
-  final String audioPath; // Local asset path OR https:// MP3 URL
-
+  final String audioPath; 
   const Song({
     required this.id,
     required this.title,
@@ -17,7 +16,7 @@ class Song {
     required this.audioPath,
   });
 
-  // Read a song document from Cloud Firestore
+
   factory Song.fromFirestore(String id, Map<String, dynamic> data) {
     return Song(
       id: id,
@@ -31,8 +30,7 @@ class Song {
   }
 }
 
-// Local starter songs so the app works immediately before connecting Firebase.
-// Put matching MP3 files inside assets/audio/, or replace with https:// links.
+
 const List<Song> sampleSongs = [
   Song(
     id: '1',

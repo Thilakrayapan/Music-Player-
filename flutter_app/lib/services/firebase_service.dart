@@ -3,11 +3,9 @@ import 'package:firebase_auth/firebase_auth.dart';
 
 import '../models/song.dart';
 
-/// Simple service for reading songs and saving favorites in Firebase
-/// (Spark free plan: uses Firestore only, no paid Cloud Storage).
+
 class FirebaseService {
-  // Change this to `true` after running `flutterfire configure`
-  // and initializing Firebase in lib/main.dart.
+
   static const bool enabled = false;
 
   Future<List<Song>> loadSongs() async {
